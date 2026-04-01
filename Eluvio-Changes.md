@@ -60,8 +60,6 @@ Based on upstream tag `n8.0.1`, fork point tagged `elv-release-8.0.1-pre-patch`.
 
 ### 1. CENC and AES-128 Encryption
 
-**Patch:** `patch_encryption.patch`
-
 **Commit message:**
 ```
 Add CENC CBCS pattern encryption and AES-128 DASH segment encryption
@@ -93,8 +91,6 @@ Add CENC CBCS pattern encryption and AES-128 DASH segment encryption
 
 ### 2. Avpipe Integration and PTS-Based Segment Cutting
 
-**Patch:** `patch_segment_pts.patch` (apply after `patch_encryption.patch`)
-
 **Commit message:**
 ```
 Add PTS-based segment cutting and avpipe integration for dash/segment muxers
@@ -121,8 +117,6 @@ Add PTS-based segment cutting and avpipe integration for dash/segment muxers
 
 ### 3. libx265 HDR and B-frame Options
 
-**Patch:** `patch_x265_params.patch`
-
 **Commit message:**
 ```
 Add max-cll, master-display, and bframes options to libx265 encoder
@@ -139,8 +133,6 @@ Add max-cll, master-display, and bframes options to libx265 encoder
 
 ### 4. NVENC Log Level
 
-**Patch:** `patch_nvenc_log.patch`
-
 **Commit message:**
 ```
 Change NVENC version log from VERBOSE to INFO for visibility
@@ -151,8 +143,6 @@ Change NVENC version log from VERBOSE to INFO for visibility
 | `libavcodec/nvenc.c` | Change NVENC version log level from `AV_LOG_VERBOSE` to `AV_LOG_INFO` |
 
 ### 5. RTP Listen Timeout
-
-**Patch:** `patch_rtp_timeout.patch`
 
 **Commit message:**
 ```
@@ -168,8 +158,6 @@ Add listen_timeout option to RTP protocol
 | `libavformat/rtpproto.c` | Add `listen_timeout` option: a separate timeout for waiting for the initial RTP packet, disabled after first packet is received |
 
 ### 6. Configure Debug Script
-
-**Patch:** `patch_configure_debug.patch`
 
 **Commit message:**
 ```
