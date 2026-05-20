@@ -40,8 +40,8 @@ Ideally all changes are applied in well defined functional patches to keep every
 
 ### Release 8.0.1
 
-- `elv-release-8.0.1-pre-patch`
-- `elv-release-8.0.1` 
+- `elv-release-8.0.1-pre-patch`  - set at FFmpeg upstream `n8.0.1`
+- `elv-release-8.0.1`            - created by applying clean functional "ELUVIO" patches
 
 Also:
 
