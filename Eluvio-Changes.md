@@ -30,6 +30,14 @@ Ideally all changes are applied in well defined functional patches to keep every
  
 ## History
 
+### Release 8.0.2
+
+> 2026-05-20
+
+- `elv-release-8.0.2-pre-patch`  - set at FFmpeg upstream `n8.0.2`
+- `elv-release-8.0.1`            - created by merging FFmpeg `n8.0.2` into `elv-release-8.0.1`
+
+
 ### Release 8.0.1
 
 - `elv-release-8.0.1-pre-patch`
